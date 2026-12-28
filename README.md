@@ -11,7 +11,7 @@ Ranks jobs from 5 sources against your resume and explains why each one fits or 
 - `TypeScript` `React` `Express` `Supabase` `pgvector` `Vercel`
 - 🔗 [Live app](https://job-radar-orcin.vercel.app/)
 
-### 🎧 [CloudServe Support Automation](https://github.com/hemanth10-bit/cloudserve-support-capstone): FDE capstone
+### 🎧 [CloudServe Support Automation](https://github.com/hemanth10-bit/cloudserve-support-capstone): 
 First-line support that drafts cited replies and escalates anything risky or uncertain to a person.
 - Classify, retrieve, route, draft, validate (7 checks), with a decision log and a kill switch
 - 95.8% out-of-fold intent accuracy and 96.2% top-5 retrieval hit rate on the project dataset
